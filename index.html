@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valheim — Mundo Viking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <h1 class="logo">Valheim</h1>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#jogo">O Jogo</a>
+        <a href="#biomas">Biomas</a>
+        <a href="#construir">Construção</a>
+        <a href="#galeria">Galeria</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Hero — Valheim">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <h2 class="hero-title">Entre no mundo dos deuses e dos Vikings</h2>
+        <p class="hero-sub">Sobreviva, construa e descubra as terras de Valheim — um purgatório viking repleto de perigos, beleza e mistério.</p>
+        <div class="hero-cta">
+          <a href="#sobre" class="btn">Começar a ler</a>
+          <a href="#galeria" class="btn ghost">Ver imagens</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section reveal">
+      <div class="container">
+        <h2>Sobre Valheim</h2>
+        <h3>Uma experiência cooperativa de sobrevivência</h3>
+        <p>Valheim é um jogo de sobrevivência e exploração com fortes inspirações na mitologia nórdica. Jogadores assumem o papel de guerreiros caídos cuja jornada é provar seu valor no purgatório do décimo mundo — Valheim. O título mistura construção, combate, caça e exploração em um mundo gerado proceduralmente.</p>
+        <p>O jogo enfatiza cooperação: com amigos, construir bases, enfrentar chefes e explorar biomas variados se torna tanto uma necessidade quanto um prazer. Mesmo solo, Valheim oferece um ritmo recompensador para quem aprecia progressão por conquistas e crafting.</p>
+
+        <h4>Atmosfera</h4>
+        <p>O design sonoro e a estética pixelizada de Valheim criam uma atmosfera que varia entre o épico e o contemplativo. Florestas enevoadas, costas rochosas e planícies cobertas por neblina transmitem uma sensação de descoberta constante.</p>
+      </div>
+    </section>
+
+    <section id="jogo" class="section alt reveal">
+      <div class="container">
+        <h2>Como funciona o jogo</h2>
+        <h3>Jogabilidade e mecânicas centrais</h3>
+        <p>O jogador começa praticamente sem recursos e precisa coletar, caçar, minerar e aprender receitas de crafting para sobreviver. Ferramentas, armas, armaduras e estruturas são criadas com materiais locais, e o progresso é marcado por chefes espalhados pelo mundo.</p>
+        <p>Exploração e levantamento de recursos são essenciais: cada bioma oferece materiais exclusivos e perigos crescentes. O ciclo de dia e noite, clima e calor também são fatores a considerar, influenciando a sobrevivência e as estratégias.</p>
+
+        <h4>Multiplayer</h4>
+        <p>Valheim suporta partidas cooperativas com servidores dedicados ou locais. Jogar com amigos acelera a construção, facilita a derrubada de chefes e torna a jornada mais dinâmica. Coordenação, divisão de tarefas e criação de bases fortes aumentam bastante a longevidade do jogo.</p>
+      </div>
+    </section>
+
+    <section id="biomas" class="section reveal">
+      <div class="container">
+        <h2>Biomas</h2>
+        <h3>Uma variedade de ambientes</h3>
+        <p>Valheim possui vários biomas com identidade própria: florestas, pradarias, pântanos, montanhas e as regiões marítimas. Cada região traz inimigos distintos, recursos únicos e um aspeto visual que muda completamente a experiência.</p>
+        <p>Explorar além do mapa inicial leva a encontros cada vez mais desafiadores — recompensas adequadas são oferecidas para quem se aventura em territórios hostis.</p>
+
+        <h4>Dicas rápidas</h4>
+        <ul>
+          <li>Leve tochas e alimentos ao explorar biomas escuros.</li>
+          <li>Construa abrigo perto de pontos de coleta importantes.</li>
+          <li>Melhore ferramentas antes de aventurar-se nas montanhas.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="construir" class="section alt reveal">
+      <div class="container">
+        <h2>Construção e Crafting</h2>
+        <h3>Da palafita rústica às fortalezas</h3>
+        <p>O sistema de construção de Valheim é flexível e intuitivo: pilares, paredes, telhados e móveis podem ser combinados para criar desde casas simples até fortalezas defensivas. A física das construções exige atenção — estruturas mal suportadas podem desabar.</p>
+        <p>Crafting é o coração do progresso; novas receitas surgem ao descobrir materiais e derrotar inimigos importantes. Investir em uma bancada de trabalho, forja e melhorias é crucial para progredir.</p>
+
+        <h4>Conselhos de construção</h4>
+        <p>Priorize uma base com armazenamento seguro, uma área de produção (forja e bancada) e fácil acesso ao transporte — rios e o mar ajudam na logística quando o mapa cresce.</p>
+      </div>
+    </section>
+
+    <section id="galeria" class="section reveal gallery">
+      <div class="container">
+        <h2>Galeria</h2>
+        <h3>Imagens e capturas</h3>
+        <p>Uma imagem vale mais que mil palavras — veja abaixo uma captura estilizada representando o clima do jogo.</p>
+
+        <div class="image-card">
+          <figure>
+            <img src="img/image.png" alt="Cena de Valheim" class="styled-image" id="featured-image">
+            <figcaption>Cena inspirada em Valheim — paisagem, neblina e arquitetura rústica.</figcaption>
+          </figure>
+        </div>
+
+        <h4>Mais texto para preencher a página</h4>
+        <p>Valheim recompensa a curiosidade — muitas vezes um pequeno desvio em direção a uma ilha distante revela um baú, um inimigo raro ou um recurso valioso. A atenção ao mapa, às pistas ambientais e às mudanças climáticas pode transformar perigos em oportunidades.</p>
+        <p>O combate em Valheim é simples, mas profundo: gestão de stamina, posicionamento e uso inteligente de armas e escudos fazem a diferença. Aprender o padrão dos inimigos e quando recuar é tão importante quanto atacar.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <h2>Conclusão</h2>
+        <h3>Por que jogar</h3>
+        <p>Valheim oferece uma mistura equilibrada entre desafio e recompensa, design atmosférico e progressão clara. Seja você um jogador solo em busca de tranquilidade ou alguém que deseja aventuras cooperativas, há muito para explorar e construir.</p>
+        <p>Continue aprimorando seu abrigo, experimentando novas receitas e enfrentando os mistérios que o mundo oferece. Valheim é um convite à criatividade e à coragem — aproveite a jornada.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 — Página criada como tributo a Valheim. Conteúdo informativo e artístico.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
